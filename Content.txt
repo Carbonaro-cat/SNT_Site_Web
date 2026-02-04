@@ -1,0 +1,23 @@
+Le Web
+
+Qu'est ce que le Web ?
+
+Le web est un ensemble de documents (texte, image, audio, vidéo, etc...) hébergés sur des serveurs et reliés entre eux grâce à des liens hypertexte, bien que l'on y accèdent via Internet le web est désigne bien les documents en eux même et non pas le réseau utilisé pour les stocker et y accéder.
+
+
+
+Le fonctionnement du web.
+
+Lorsque l'on veut accéder au web notre machine (ordinateur, smartphone, tablette, etc) est identifié comme un client. Lorsque l'on veut accéder à une ressource hébergée sur un serveur on va envoyer une demande à ce dernier, on appelle cette demande une "requête HTTP", ensuite le serveur va renvoyer les contenus au client (ou bien une erreur dans le cas ou la requête était invalide). Pour identifier une page recherchée le serveur utilise son URL qui est composée de 3 partie: le protocole (HTTPS le plus souvent), le nom de domaine et le chemin vers la ressource.
+
+
+
+
+Les Pages Web
+
+Une page web est constituée de deux langages: Le HTML, qui permet de définir la structure du site web et son contenu ainsi que le CSS (aussi appelée feuille de style) qui permet la mise en forme du site web (arrière plan, type/taille de police, couleur des éléments, positionnement, etc...), il est également possible d'utiliser plusieurs feuilles de style. Ces deux langages sont basés sur l'utilisation de balises qui identifient les différentes instructions (titres, liens hypertexte, texte simple, listes). Les liens hypertexte peuvent pointer dans la même page HTML, vers d'autres pages du site (en utilisant des chemin d'accès relatifs) ou même vers d'autres sites web (en utilisant des chemins d'accès absolus ici). Ces pages web vont ensuite être interprétées par un navigateur web qui va déterminer comment l'afficher sur l'écran de l'ordinateur. Les pages web sont stockées localement sur le client après avoir été envoyées comme d'autres éléments tel que les cookies.
+
+
+Les moteurs de recherche
+
+Les moteurs de recherche parcourent le web et ind
